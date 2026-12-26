@@ -1,0 +1,466 @@
+.studyNow {
+  color: var(--green);
+}
+.caution {
+  padding: 0 0 18px;
+}
+.outline li strong {
+  display: block;
+  color: var(--green);
+}
+.outline .textlink {
+  margin-right: 18px;
+}
+.note {
+  margin-top: 16px;
+  padding: 15px 18px;
+  border-left: 3px solid #c5824c;
+  background: color-mix(in srgb, #d9964d 9%, transparent);
+}
+.note strong,
+.flip .tag,
+.turn {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: var(--rust);
+}
+.note strong {
+  margin-bottom: 4px;
+}
+progress {
+  display: block;
+  width: 100%;
+  height: 7px;
+  border-radius: 9px;
+  overflow: hidden;
+  border: 0;
+  accent-color: var(--green);
+  margin: 10px 0 18px;
+  background: var(--line);
+}
+progress::-webkit-progress-bar {
+  background: var(--line);
+}
+progress::-webkit-progress-value {
+  background: var(--green);
+  border-radius: 10px;
+}
+.cue,
+.slideGroup {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+.cue input {
+  width: 19px;
+  height: 19px;
+  margin: 18px 0 0;
+  flex-shrink: 0;
+  accent-color: var(--green);
+  cursor: pointer;
+}
+.cue details {
+  flex: 1;
+}
+.cue + .cue,
+.slideGroup + .slideGroup,
+.article details,
+.recall > details {
+  border-top: 1px solid var(--line);
+}
+.article > .textlink {
+  margin-bottom: 15px;
+}
+.recall > .btn {
+  margin-top: 18px;
+}
+.slideGroup {
+  padding: 16px 0;
+  justify-content: space-between;
+}
+.slideGroup > div {
+  min-width: 0;
+}
+.slideGroup > .textlink {
+  flex-shrink: 0;
+}
+.slideGroup small {
+  margin-top: 4px;
+}
+.slideGroup small .textlink {
+  font-size: 12px;
+}
+.hits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+.hits a {
+  font-size: 13px;
+  background: var(--soft);
+  color: var(--green);
+  padding: 4px 9px;
+  border-radius: 6px;
+}
+.memory {
+  max-width: 760px;
+}
+.deckFilters {
+  display: grid;
+  grid-template-columns: minmax(140px, 1fr) 2fr auto;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+.deckFilters .btn {
+  font-size: 13px;
+  min-height: 40px;
+  padding: 8px 14px;
+}
+.deckFilters select {
+  text-overflow: ellipsis;
+}
+.flip {
+  width: 100%;
+  padding: 38px 6%;
+  min-height: 305px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  border-radius: 22px;
+  box-shadow:
+    0 5px 0 var(--soft),
+    0 6px 0 var(--line);
+  transition: border-color 0.2s;
+}
+.flip:hover {
+  border-color: var(--green);
+}
+.flip .tag {
+  color: var(--green);
+  font-size: 11px;
+}
+.flashTitle {
+  font: 700 31px/1.32 var(--serif);
+  text-wrap: balance;
+}
+.turn {
+  color: var(--green);
+  font-size: 14px;
+  font-weight: 500;
+}
+.shown {
+  gap: 14px;
+}
+.shown .flashTitle {
+  font-size: 23px;
+}
+.flashAnswer {
+  font-size: 17px;
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+  line-height: 1.75;
+  text-align: left;
+}
+.ratings {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 25px;
+}
+.ratings button:first-child {
+  color: var(--rust);
+}
+.cardStatus,
+.hint {
+  font-size: 13px;
+  color: var(--muted);
+}
+.hint {
+  text-align: center;
+  margin: 15px 0 26px;
+}
+.finish {
+  text-align: center;
+  padding: 40px 12px;
+}
+.finish > svg {
+  width: 40px;
+  height: 40px;
+  padding: 9px;
+  background: var(--soft);
+  color: var(--green);
+  border-radius: 50%;
+  margin-bottom: 16px;
+}
+.finish .btn {
+  margin: 6px;
+}
+.revert {
+  display: flex;
+  margin-top: 14px;
+  color: var(--muted);
+}
+@media (max-width: 1150px) {
+  nav {
+    gap: 20px;
+  }
+}
+@media (min-width: 821px) and (max-width: 955px) {
+  nav a svg {
+    display: none;
+  }
+  nav {
+    gap: 14px;
+  }
+}
+@media (max-width: 720px) {
+  .deckFilters {
+    grid-template-columns: 1fr auto;
+  }
+  .deckFilters select:nth-child(2) {
+    order: 3;
+    grid-column: span 2;
+  }
+  .deckFilters select {
+    width: 100%;
+  }
+  .memory .textlink,
+  .slideGroup .textlink {
+    font-size: 13px;
+  }
+  .flashTitle {
+    font-size: 25px;
+  }
+  .shown .flashTitle {
+    font-size: 21px;
+  }
+  .flashAnswer {
+    font-size: 15px;
+  }
+  .flip {
+    padding: 24px 6%;
+    min-height: 255px;
+  }
+  .cardStatus,
+  .hint {
+    font-size: 12px;
+  }
+  .ratings {
+    gap: 10px;
+  }
+  .ratings .btn {
+    padding-inline: 5px;
+  }
+  .relatedLinks {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .relatedLinks h3 {
+    font-size: 16px;
+  }
+  .memory p.muted {
+    font-size: 13px;
+  }
+}
+@media (max-width: 520px) {
+  .tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px;
+    border-bottom: none;
+    background: var(--bg);
+    border-radius: 10px;
+    padding: 5px;
+  }
+  .tabs button {
+    justify-content: center;
+    font-size: 12px;
+    border: 1px solid transparent;
+    border-radius: 7px;
+  }
+  .tabs button.active {
+    background: var(--soft);
+    border: 1px solid var(--green);
+  }
+  nav a {
+    flex: auto;
+    font-size: 10.5px;
+  }
+  .memory h2 {
+    font-size: 23px;
+  }
+  .slideGroup {
+    font-size: 13px;
+  }
+}
+@media (max-width: 370px) {
+  nav {
+    gap: 3px;
+  }
+  nav a {
+    font-size: 10px;
+  }
+  .cardStatus {
+    font-size: 11px;
+  }
+}
+.grading {
+  scroll-margin-top: 20px;
+  margin: 0 0 22px;
+}
+.gradeAction,
+.gradeSummary,
+.criterion summary {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.gradeAction .btn,
+.gradeSummary .btn {
+  flex-shrink: 0;
+}
+.gradeSummary {
+  background: var(--soft);
+  border-radius: 14px;
+  padding: 16px 20px;
+  justify-content: space-between;
+}
+.gradePoints {
+  font-size: 30px;
+  line-height: 1.5;
+  font-weight: 700;
+  color: var(--green);
+}
+.gradePoints span {
+  font-weight: 500;
+  font-size: 15px;
+}
+.gradeTip {
+  font-size: 14px;
+}
+.criterion {
+  border-top: 1px solid var(--line);
+}
+.criterion summary {
+  list-style: none;
+  gap: 10px;
+  font-size: 15px;
+  margin: 0;
+  padding: 13px 0;
+  color: var(--text);
+}
+.criterion summary::-webkit-details-marker {
+  display: none;
+}
+.criterion summary:after {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-bottom: 2px solid var(--muted);
+  border-right: 2px solid var(--muted);
+  transform: rotate(45deg);
+  margin-right: 4px;
+  flex-shrink: 0;
+}
+.criterion[open] summary:after {
+  transform: rotate(225deg);
+}
+.criterion b {
+  margin-left: auto;
+  padding-right: 5px;
+  white-space: nowrap;
+  font-size: 14px;
+}
+.criterion svg,
+.criterion b,
+.criterion small {
+  color: var(--green);
+}
+.criterion.incomplete svg,
+.criterion.incomplete b,
+.criterion.incomplete small {
+  color: var(--rust);
+}
+.criterion > div {
+  padding: 0 0 16px 29px;
+  font-size: 14px;
+}
+.criterion small {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.gradeLimit {
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+@media (max-width: 520px) {
+  .gradeAction {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .gradeAction small {
+    text-align: center;
+  }
+  .gradeSummary {
+    padding: 12px;
+    gap: 6px;
+  }
+  .gradeSummary .btn {
+    padding-inline: 9px;
+  }
+  .gradeSummary .tag {
+    font-size: 10px;
+  }
+  .criterion summary {
+    font-size: 13px;
+    gap: 7px;
+  }
+  .criterion b {
+    font-size: 12px;
+  }
+  .criterion > div {
+    padding-left: 0;
+  }
+}
+.outlineJump {
+  margin: -4px 0 15px;
+}
+.syllabus h3 {
+  padding: 17px 0;
+  border-bottom: 1px solid var(--line);
+}
+.sourceReading > .textlink + .textlink {
+  margin-left: 20px;
+}
+.sourceHeading {
+  margin-bottom: 8px;
+}
+.sourceNote {
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+.sourceNote .textlink {
+  margin-top: 8px;
+}
+.practicePrompt {
+  margin-top: 0;
+}
+.cardSourceNote {
+  margin: 16px 0 0;
+  font-size: 13px;
+}
+@media (max-width: 520px) {
+  .sourceReading > .textlink {
+    display: flex;
+    width: fit-content;
+  }
+  .sourceReading > .textlink + .textlink {
+    margin-left: 0;
+  }
+}

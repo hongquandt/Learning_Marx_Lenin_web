@@ -1,0 +1,482 @@
+[
+  {
+    "id": "q1",
+    "n": 1,
+    "title": "Triết học là gì?",
+    "answer": "Triết học là hệ thống quan điểm lý luận chung nhất về thế giới và vị trí của con người trong thế giới đó, là khoa học về những quy luật vận động, phát triển chung nhất của tự nhiên, xã hội và tư duy.",
+    "topic": 1,
+    "chapter": 1
+  },
+  {
+    "id": "q2",
+    "n": 2,
+    "title": "Triết học ra đời từ những nguồn gốc nào?",
+    "answer": "Triết học ra đời từ hai nguồn gốc cơ bản là nguồn gốc nhận thức và nguồn gốc xã hội.",
+    "topic": 1,
+    "chapter": 1
+  },
+  {
+    "id": "q3",
+    "n": 3,
+    "title": "Vấn đề cơ bản của triết học là gì?",
+    "answer": "Đó là quan hệ giữa tư duy và tồn tại, giữa ý thức và vật chất. Hai mặt cần giải quyết là cái nào có trước, quyết định cái nào và con người có khả năng nhận thức thế giới hay không.",
+    "topic": 1,
+    "chapter": 1
+  },
+  {
+    "id": "q4",
+    "n": 4,
+    "title": "Mặt thứ nhất của vấn đề cơ bản của triết học giải quyết vấn đề gì?",
+    "answer": "Giải quyết mối quan hệ giữa vật chất và ý thức, yếu tố nào có trước và yếu tố nào quyết định yếu tố nào.",
+    "topic": 1,
+    "chapter": 1
+  },
+  {
+    "id": "q5",
+    "n": 5,
+    "title": "Mặt thứ hai của vấn đề cơ bản của triết học giải quyết vấn đề gì?",
+    "answer": "Giải quyết vấn đề con người có khả năng nhận thức được thế giới hay không.",
+    "topic": 1,
+    "chapter": 1
+  },
+  {
+    "id": "q6",
+    "n": 6,
+    "title": "V.I. Lênin định nghĩa vật chất như thế nào?",
+    "answer": "Vật chất là một phạm trù triết học dùng để chỉ thực tại khách quan được đem lại cho con người trong cảm giác, được cảm giác của chúng ta chép lại, chụp lại, phản ánh và tồn tại không lệ thuộc vào cảm giác.",
+    "topic": 2,
+    "chapter": 2
+  },
+  {
+    "id": "q7",
+    "n": 7,
+    "title": "Theo định nghĩa của Lênin, thuộc tính cơ bản nhất của vật chất là gì?",
+    "answer": "Thuộc tính cơ bản nhất của vật chất là tính khách quan, tức là tồn tại độc lập, không phụ thuộc vào ý thức con người.",
+    "topic": 2,
+    "chapter": 2
+  },
+  {
+    "id": "q8",
+    "n": 8,
+    "title": "Ý nghĩa phương pháp luận của định nghĩa vật chất của Lênin là gì?",
+    "answer": "Xuất phát từ hiện thực khách quan, tôn trọng quy luật và phát huy vai trò của nhận thức. Định nghĩa khắc phục việc đồng nhất vật chất với một vật thể cụ thể, bác bỏ duy tâm và bất khả tri, mở đường cho nghiên cứu khoa học.",
+    "topic": 2,
+    "chapter": 2
+  },
+  {
+    "id": "q9",
+    "n": 9,
+    "title": "Ý thức có nguồn gốc từ đâu?",
+    "answer": "Ý thức có hai nguồn gốc là tự nhiên (bộ óc người và thế giới khách quan tác động vào bộ óc) và xã hội (lao động và ngôn ngữ).",
+    "topic": 3,
+    "chapter": 2
+  },
+  {
+    "id": "q10",
+    "n": 10,
+    "title": "Bản chất của ý thức là gì?",
+    "answer": "Ý thức là sự phản ánh năng động, sáng tạo thế giới khách quan vào bộ óc con người, đồng thời mang bản chất xã hội.",
+    "topic": 3,
+    "chapter": 2
+  },
+  {
+    "id": "q11",
+    "n": 11,
+    "title": "Ý thức có những thành phần cơ bản nào?",
+    "answer": "Theo yếu tố hợp thành, slide 148 nhấn mạnh tri thức, tình cảm và ý chí. Đề cương tự luận còn nêu niềm tin và lý trí. Tri thức giữ vai trò cốt lõi. Theo chiều sâu, có tự ý thức, tiềm thức và vô thức.",
+    "topic": 3,
+    "chapter": 2
+  },
+  {
+    "id": "q12",
+    "n": 12,
+    "title": "Vật chất có vai trò như thế nào đối với ý thức?",
+    "answer": "Vật chất quyết định nguồn gốc, nội dung, bản chất và sự vận động, phát triển của ý thức.",
+    "topic": 4,
+    "chapter": 2
+  },
+  {
+    "id": "q13",
+    "n": 13,
+    "title": "Ý thức tác động trở lại vật chất như thế nào?",
+    "answer": "Ý thức tác động trở lại vật chất thông qua hoạt động thực tiễn của con người; có thể thúc đẩy hoặc kìm hãm sự phát triển của hiện thực.",
+    "topic": 4,
+    "chapter": 2
+  },
+  {
+    "id": "q14",
+    "n": 14,
+    "title": "Bài học phương pháp luận từ mối quan hệ giữa vật chất và ý thức là gì?",
+    "answer": "Phải xuất phát từ thực tế khách quan, đồng thời phát huy tính năng động, sáng tạo của ý thức; tránh chủ quan, duy ý chí.",
+    "topic": 4,
+    "chapter": 2
+  },
+  {
+    "id": "q15",
+    "n": 15,
+    "title": "Mối liên hệ phổ biến là gì?",
+    "answer": "Mọi sự vật và các mặt trong mỗi sự vật đều có liên hệ, quy định và tác động lẫn nhau. Mối liên hệ phổ biến còn chỉ những liên hệ tồn tại ở nhiều lĩnh vực như liên hệ giữa nguyên nhân và kết quả.",
+    "topic": 5,
+    "chapter": 2
+  },
+  {
+    "id": "q16",
+    "n": 16,
+    "title": "Mối liên hệ có những tính chất cơ bản nào?",
+    "answer": "Mối liên hệ có ba tính chất cơ bản: tính khách quan, tính phổ biến và tính đa dạng, phong phú.",
+    "topic": 5,
+    "chapter": 2
+  },
+  {
+    "id": "q17",
+    "n": 17,
+    "title": "Quan điểm toàn diện yêu cầu điều gì?",
+    "answer": "Phải xem xét sự vật trong các mối liên hệ của nó, đánh giá nhiều mặt, nhiều yếu tố và xác định mối liên hệ chủ yếu để giải quyết vấn đề.",
+    "topic": 5,
+    "chapter": 2
+  },
+  {
+    "id": "q18",
+    "n": 18,
+    "title": "Phát triển là gì?",
+    "answer": "Phát triển là quá trình vận động theo khuynh hướng đi lên, từ thấp đến cao, từ đơn giản đến phức tạp, từ kém hoàn thiện đến hoàn thiện hơn.",
+    "topic": 6,
+    "chapter": 2
+  },
+  {
+    "id": "q19",
+    "n": 19,
+    "title": "Phát triển có những tính chất cơ bản nào?",
+    "answer": "Slide 175 và đáp án ngắn nêu tính khách quan, tính phổ biến và tính đa dạng, phong phú. Khi viết tự luận, trình bày thêm tính kế thừa theo đề cương, tức là cái mới giữ lại có chọn lọc các yếu tố còn phù hợp của cái cũ.",
+    "topic": 6,
+    "chapter": 2
+  },
+  {
+    "id": "q20",
+    "n": 20,
+    "title": "Quan điểm phát triển yêu cầu điều gì?",
+    "answer": "Phải xem xét sự vật trong quá trình vận động, phát triển; không bảo thủ, trì trệ và cần nhận thức xu hướng phát triển của sự vật.",
+    "topic": 6,
+    "chapter": 2
+  },
+  {
+    "id": "q21",
+    "n": 21,
+    "title": "Cái riêng và cái chung là gì?",
+    "answer": "Cái riêng là một sự vật, hiện tượng hay quá trình cụ thể; cái chung là những mặt, thuộc tính được lặp lại ở nhiều cái riêng.",
+    "topic": 7,
+    "chapter": 2
+  },
+  {
+    "id": "q22",
+    "n": 22,
+    "title": "Cái riêng và cái chung có mối quan hệ như thế nào?",
+    "answer": "Cái chung chỉ tồn tại trong cái riêng và thông qua cái riêng. Cái riêng chỉ tồn tại trong quan hệ với cái chung. Cái riêng phong phú hơn, còn cái chung phản ánh những liên hệ bản chất thì sâu sắc hơn.",
+    "topic": 7,
+    "chapter": 2
+  },
+  {
+    "id": "q23",
+    "n": 23,
+    "title": "Ý nghĩa phương pháp luận của cặp phạm trù cái riêng và cái chung là gì?",
+    "answer": "Cần xuất phát từ cái riêng để tìm ra cái chung, đồng thời vận dụng cái chung vào từng trường hợp cụ thể một cách phù hợp.",
+    "topic": 7,
+    "chapter": 2
+  },
+  {
+    "id": "q24",
+    "n": 24,
+    "title": "Nguyên nhân và kết quả là gì?",
+    "answer": "Nguyên nhân là sự tác động lẫn nhau giữa các mặt trong một sự vật hoặc giữa các sự vật gây ra biến đổi nhất định; kết quả là biến đổi do nguyên nhân tạo ra.",
+    "topic": 8,
+    "chapter": 2
+  },
+  {
+    "id": "q25",
+    "n": 25,
+    "title": "Nguyên nhân và kết quả có mối quan hệ như thế nào?",
+    "answer": "Nguyên nhân sinh ra và có trước kết quả. Kết quả tác động trở lại nguyên nhân. Cùng một hiện tượng có thể là kết quả trong quan hệ này và là nguyên nhân trong quan hệ khác.",
+    "topic": 8,
+    "chapter": 2
+  },
+  {
+    "id": "q26",
+    "n": 26,
+    "title": "Ý nghĩa phương pháp luận của cặp phạm trù nguyên nhân và kết quả là gì?",
+    "answer": "Muốn giải quyết một vấn đề cần tìm đúng nguyên nhân, phân biệt nguyên nhân chủ yếu và thứ yếu để có biện pháp phù hợp.",
+    "topic": 8,
+    "chapter": 2
+  },
+  {
+    "id": "q27",
+    "n": 27,
+    "title": "Chất và lượng là gì?",
+    "answer": "Chất là tính quy định khách quan, là sự thống nhất hữu cơ của các thuộc tính làm cho sự vật là nó và phân biệt với sự vật khác. Lượng biểu thị số lượng, quy mô, trình độ, tốc độ và nhịp điệu vận động, phát triển của sự vật.",
+    "topic": 9,
+    "chapter": 2
+  },
+  {
+    "id": "q28",
+    "n": 28,
+    "title": "Độ, điểm nút và bước nhảy là gì?",
+    "answer": "Độ là khoảng giới hạn trong đó biến đổi lượng chưa làm thay đổi chất cơ bản. Điểm nút là giới hạn mà sự tích lũy về lượng đã đủ để dẫn tới thay đổi chất. Bước nhảy là quá trình chuyển hóa về chất do biến đổi về lượng trước đó.",
+    "topic": 9,
+    "chapter": 2
+  },
+  {
+    "id": "q29",
+    "n": 29,
+    "title": "Ý nghĩa phương pháp luận của quy luật lượng – chất là gì?",
+    "answer": "Cần tích lũy dần về lượng để tạo sự thay đổi về chất, tránh nóng vội, đồng thời biết thực hiện bước nhảy khi điều kiện đã chín muồi.",
+    "topic": 9,
+    "chapter": 2
+  },
+  {
+    "id": "q30",
+    "n": 30,
+    "title": "Mặt đối lập là gì?",
+    "answer": "Mặt đối lập là những mặt, thuộc tính, khuynh hướng vận động trái ngược nhau nhưng cùng tồn tại trong một sự vật, hiện tượng.",
+    "topic": 10,
+    "chapter": 2
+  },
+  {
+    "id": "q31",
+    "n": 31,
+    "title": "Mâu thuẫn biện chứng là gì?",
+    "answer": "Mâu thuẫn biện chứng là sự thống nhất và đấu tranh giữa các mặt đối lập trong cùng một sự vật, hiện tượng.",
+    "topic": 10,
+    "chapter": 2
+  },
+  {
+    "id": "q32",
+    "n": 32,
+    "title": "Đấu tranh giữa các mặt đối lập có vai trò gì?",
+    "answer": "Đấu tranh làm mâu thuẫn phát triển tới điều kiện giải quyết. Sự thống nhất và đấu tranh giữa các mặt đối lập là nguồn gốc, động lực bên trong của vận động và phát triển.",
+    "topic": 10,
+    "chapter": 2
+  },
+  {
+    "id": "q33",
+    "n": 33,
+    "title": "Thực tiễn là gì?",
+    "answer": "Thực tiễn là toàn bộ hoạt động vật chất – cảm tính có mục đích, mang tính lịch sử – xã hội của con người nhằm cải biến tự nhiên và xã hội.",
+    "topic": 11,
+    "chapter": 2
+  },
+  {
+    "id": "q34",
+    "n": 34,
+    "title": "Thực tiễn có những hình thức cơ bản nào?",
+    "answer": "Thực tiễn có ba hình thức cơ bản: hoạt động sản xuất vật chất, hoạt động chính trị - xã hội và hoạt động thực nghiệm khoa học.",
+    "topic": 11,
+    "chapter": 2
+  },
+  {
+    "id": "q35",
+    "n": 35,
+    "title": "Thực tiễn có những vai trò nào đối với nhận thức?",
+    "answer": "Thực tiễn là cơ sở, động lực, mục đích của nhận thức và là tiêu chuẩn kiểm tra chân lý.",
+    "topic": 11,
+    "chapter": 2
+  },
+  {
+    "id": "q36",
+    "n": 36,
+    "title": "Lực lượng sản xuất là gì?",
+    "answer": "Lực lượng sản xuất là sự kết hợp giữa người lao động với tư liệu sản xuất, tạo ra sức sản xuất và năng lực thực tiễn để cải biến tự nhiên.",
+    "topic": 12,
+    "chapter": 3
+  },
+  {
+    "id": "q37",
+    "n": 37,
+    "title": "Quan hệ sản xuất là gì?",
+    "answer": "Quan hệ sản xuất là quan hệ giữa người với người trong quá trình sản xuất, bao gồm quan hệ sở hữu, tổ chức quản lý và phân phối sản phẩm.",
+    "topic": 12,
+    "chapter": 3
+  },
+  {
+    "id": "q38",
+    "n": 38,
+    "title": "Lực lượng sản xuất và quan hệ sản xuất có mối quan hệ như thế nào?",
+    "answer": "Lực lượng sản xuất quyết định quan hệ sản xuất; quan hệ sản xuất tác động trở lại lực lượng sản xuất, có thể thúc đẩy hoặc kìm hãm sự phát triển.",
+    "topic": 12,
+    "chapter": 3
+  },
+  {
+    "id": "q39",
+    "n": 39,
+    "title": "Hình thái kinh tế - xã hội là gì?",
+    "answer": "Hình thái kinh tế – xã hội là xã hội ở một giai đoạn lịch sử nhất định, với một kiểu quan hệ sản xuất đặc trưng phù hợp với trình độ nhất định của lực lượng sản xuất và một kiến trúc thượng tầng tương ứng.",
+    "topic": 13,
+    "chapter": 3
+  },
+  {
+    "id": "q40",
+    "n": 40,
+    "title": "Vì sao sự phát triển các hình thái kinh tế - xã hội là một quá trình lịch sử - tự nhiên?",
+    "answer": "Vì sự vận động của xã hội tuân theo các quy luật khách quan, bắt nguồn sâu xa từ sự phát triển của lực lượng sản xuất và diễn ra thông qua hoạt động của con người trong hoàn cảnh lịch sử cụ thể.",
+    "topic": 13,
+    "chapter": 3
+  },
+  {
+    "id": "q41",
+    "n": 41,
+    "title": "Lịch sử xã hội loài người đã trải qua những hình thái kinh tế - xã hội cơ bản nào?",
+    "answer": "Theo sơ đồ khái quát của học thuyết, có cộng sản nguyên thủy, chiếm hữu nô lệ, phong kiến, tư bản chủ nghĩa và cộng sản chủ nghĩa. Từng dân tộc có thể có con đường phát triển khác nhau.",
+    "topic": 13,
+    "chapter": 3
+  },
+  {
+    "id": "q42",
+    "n": 42,
+    "title": "Nhà nước ra đời từ đâu?",
+    "answer": "Nhà nước ra đời khi xã hội xuất hiện chế độ tư hữu, phân chia giai cấp và mâu thuẫn giai cấp không thể điều hòa.",
+    "topic": 14,
+    "chapter": 3
+  },
+  {
+    "id": "q43",
+    "n": 43,
+    "title": "Bản chất của nhà nước là gì?",
+    "answer": "Nhà nước mang bản chất giai cấp, là công cụ quyền lực chính trị của giai cấp thống trị nhằm duy trì trật tự xã hội phù hợp với lợi ích của giai cấp đó.",
+    "topic": 14,
+    "chapter": 3
+  },
+  {
+    "id": "q44",
+    "n": 44,
+    "title": "Nhà nước có những đặc trưng cơ bản nào?",
+    "answer": "Đề cương tự luận nêu ba đặc trưng gồm quản lý dân cư theo lãnh thổ, thiết lập quyền lực công cộng và có hệ thống thuế khóa. Slide 335 còn nêu chủ quyền quốc gia và quyền ban hành, thực hiện pháp luật.",
+    "topic": 14,
+    "chapter": 3
+  },
+  {
+    "id": "q45",
+    "n": 45,
+    "title": "Theo quan điểm của chủ nghĩa Mác – Lênin, con người là gì?",
+    "answer": "Con người là thực thể thống nhất giữa mặt sinh học và mặt xã hội, vừa là sản phẩm của tự nhiên, vừa là chủ thể của đời sống xã hội.",
+    "topic": 15,
+    "chapter": 3
+  },
+  {
+    "id": "q46",
+    "n": 46,
+    "title": "Bản chất con người là gì?",
+    "answer": "Bản chất con người là tổng hòa các quan hệ xã hội, được hình thành và phát triển trong những điều kiện lịch sử - xã hội cụ thể.",
+    "topic": 15,
+    "chapter": 3
+  },
+  {
+    "id": "q47",
+    "n": 47,
+    "title": "Vai trò của lao động đối với sự hình thành và phát triển con người là gì?",
+    "answer": "Lao động góp phần hình thành con người, phát triển tư duy, ngôn ngữ và các quan hệ xã hội, đồng thời giúp con người cải biến tự nhiên và xã hội.",
+    "topic": 15,
+    "chapter": 3
+  },
+  {
+    "id": "q48",
+    "n": 48,
+    "title": "Quan hệ sản xuất gồm những mặt cơ bản nào?",
+    "answer": "Quan hệ sản xuất gồm ba mặt: quan hệ sở hữu đối với tư liệu sản xuất, quan hệ tổ chức và quản lý sản xuất, quan hệ phân phối sản phẩm lao động.",
+    "topic": 12,
+    "chapter": 3
+  },
+  {
+    "id": "q49",
+    "n": 49,
+    "title": "Trong quan hệ sản xuất, quan hệ nào giữ vai trò quyết định?",
+    "answer": "Quan hệ sở hữu đối với tư liệu sản xuất giữ vai trò quyết định đối với các mặt còn lại của quan hệ sản xuất.",
+    "topic": 12,
+    "chapter": 3
+  },
+  {
+    "id": "q50",
+    "n": 50,
+    "title": "Khi quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất thì điều gì xảy ra?",
+    "answer": "Quan hệ sản xuất sẽ tạo điều kiện thúc đẩy lực lượng sản xuất phát triển.",
+    "topic": 12,
+    "chapter": 3
+  },
+  {
+    "id": "q51",
+    "n": 51,
+    "title": "Cơ sở hạ tầng quyết định kiến trúc thượng tầng như thế nào?",
+    "answer": "Cơ sở hạ tầng quyết định sự hình thành, tính chất và sự biến đổi của kiến trúc thượng tầng.",
+    "topic": null,
+    "chapter": 3
+  },
+  {
+    "id": "q52",
+    "n": 52,
+    "title": "Kiến trúc thượng tầng tác động trở lại cơ sở hạ tầng như thế nào?",
+    "answer": "Kiến trúc thượng tầng tác động trở lại cơ sở hạ tầng, có thể thúc đẩy hoặc kìm hãm sự phát triển của cơ sở hạ tầng.",
+    "topic": null,
+    "chapter": 3
+  },
+  {
+    "id": "q53",
+    "n": 53,
+    "title": "Giai cấp cơ bản là gì?",
+    "answer": "Giai cấp cơ bản là những giai cấp gắn với phương thức sản xuất thống trị của xã hội và có địa vị kinh tế - xã hội đối lập nhau.",
+    "topic": null,
+    "chapter": 3
+  },
+  {
+    "id": "q54",
+    "n": 54,
+    "title": "Đấu tranh giai cấp là gì?",
+    "answer": "Đấu tranh giai cấp là cuộc đấu tranh giữa các giai cấp có lợi ích cơ bản đối lập nhau trong một xã hội có giai cấp.",
+    "topic": null,
+    "chapter": 3
+  },
+  {
+    "id": "q55",
+    "n": 55,
+    "title": "Đấu tranh giai cấp có vai trò gì trong xã hội có giai cấp?",
+    "answer": "Đấu tranh giai cấp là một trong những động lực quan trọng thúc đẩy sự phát triển của xã hội có giai cấp.",
+    "topic": null,
+    "chapter": 3
+  },
+  {
+    "id": "q56",
+    "n": 56,
+    "title": "Dân tộc là gì?",
+    "answer": "Dân tộc là cộng đồng người ổn định, được hình thành trong lịch sử, có chung lãnh thổ, đời sống kinh tế, ngôn ngữ và những đặc điểm văn hóa, tâm lý tương đối ổn định.",
+    "topic": null,
+    "chapter": 3
+  },
+  {
+    "id": "q57",
+    "n": 57,
+    "title": "Gia đình có vai trò gì đối với xã hội?",
+    "answer": "Gia đình là tế bào của xã hội, có vai trò duy trì nòi giống, nuôi dưỡng, giáo dục con người và góp phần xây dựng xã hội.",
+    "topic": null,
+    "chapter": 3
+  },
+  {
+    "id": "q58",
+    "n": 58,
+    "title": "Tồn tại xã hội là gì?",
+    "answer": "Tồn tại xã hội là toàn bộ sinh hoạt vật chất và các điều kiện sinh hoạt vật chất của xã hội.",
+    "topic": null,
+    "chapter": 3
+  },
+  {
+    "id": "q59",
+    "n": 59,
+    "title": "Ý thức xã hội là gì?",
+    "answer": "Ý thức xã hội là phương diện sinh hoạt tinh thần của đời sống xã hội, bao gồm những quan điểm, tư tưởng, tình cảm, tâm trạng và tập quán của cộng đồng.",
+    "topic": null,
+    "chapter": 3
+  },
+  {
+    "id": "q60",
+    "n": 60,
+    "title": "Tồn tại xã hội và ý thức xã hội có mối quan hệ như thế nào?",
+    "answer": "Tồn tại xã hội quyết định ý thức xã hội; ý thức xã hội có tính độc lập tương đối và tác động trở lại tồn tại xã hội.",
+    "topic": null,
+    "chapter": 3
+  }
+]
