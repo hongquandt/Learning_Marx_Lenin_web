@@ -8,7 +8,7 @@
 
 - Chọn một chương để xem chủ đề. Mỗi chủ đề có đề luyện, dàn ý, ví dụ, liên kết slide, bài tham khảo và ô luyện viết.
 - Vào **Tự kiểm tra** để trình bày từng ý trước khi mở lời giải. Dấu tích được lưu riêng cho từng chủ đề. Nút **Đọc toàn bài** trong phần tham khảo mở tất cả các mục.
-- **Thẻ nhớ** gồm 60 câu ngắn và 30 thẻ kiểm tra mức hiểu do ứng dụng biên soạn. Dùng phím cách để lật, mũi tên trái cho thẻ cần ôn và mũi tên phải cho thẻ đã nhớ. Thẻ chưa nhớ có thể ôn lại ngay. Chu kỳ nhắc ôn trong ứng dụng là 1, 3, 7, 14 rồi 30 ngày kể từ lần đánh giá. Đây là lịch cố định. Chỉ 60 câu ngắn gốc và 15 bài tự luận được tính vào vòng tiến độ.
+- **Thẻ nhớ** gồm 75 thẻ kiến thức cho 15 chủ đề tự luận và đủ 60 câu ngắn từ Word. Lượt đề xuất ưu tiên thẻ đến hạn, tối đa 16 thẻ mỗi lượt và tối đa 8 thẻ mới. Dùng phím cách để lật, sau đó chọn **Quên**, **Nhớ một phần** hoặc **Nhớ đủ** bằng phím 1, 2 hoặc 3. Thẻ quên được xếp lại tối đa một lần trong lượt. Thẻ nhớ một phần được hẹn trong vòng một ngày. Thẻ đến hạn và nhớ đủ được giãn lịch theo mốc 1, 3, 7, 14 và 30 ngày. Ôn sớm và nhớ đủ giữ nguyên hạn.
 - **Tra cứu trong 357 slide** chia PDF thành 46 mục, hỗ trợ tìm không dấu theo tiêu đề và lớp chữ của từng trang. Các trang ảnh có thể cần xem trực tiếp. Trình xem PDF của trình duyệt quyết định việc nhảy đến số trang đã chọn.
 - Trong mục **Câu hỏi ngắn**, viết thử rồi mở đáp án. Có thể lọc theo chương, trạng thái, câu trọng tâm hoặc mở rộng.
 - Bấm **Đánh dấu đã thuộc** để cập nhật tiến độ trên tổng số 75 câu. Dùng biểu tượng dấu trang để lưu riêng câu cần ôn lại.
@@ -20,7 +20,7 @@
 - `src/outline-scope.js` chép danh mục của ảnh đề cương cuối kỳ. Ba chương lần lượt có 1, 10 và 4 mục. Đề luyện viết được biên soạn theo các mục này.
 - `src/outline-word.json` được trích trực tiếp từ `public/de-cuong.docx`. Tab **Đề cương Word** và đáp án câu ngắn lấy từ tệp này. Các đoạn bị ngắt trang được nối lại. Mục **Đối chiếu tài liệu** ghi những chỗ cần đọc thêm hoặc khác cách trình bày, gồm cả lỗi lặp trong đáp án câu 58.
 - Có thể chạy `python scripts/outline-source.py` để so dữ liệu trên web với bản Word đang đóng gói. Tùy chọn `--write` tạo lại dữ liệu từ bản Word đã đối chiếu.
-- `src/review.js` chứa các gợi ý ghi nhớ và 30 thẻ biên soạn thêm. Các thẻ này tách khỏi đề thi thử.
+- `src/flashcard-content.js` chứa các thẻ trọng tâm và vị trí mục nguồn trong Word. Thẻ câu 58 dùng định nghĩa theo slide 338 vì đáp án Word có cụm từ lặp. `src/review.js` chứa gợi ý và câu kiểm tra mức hiểu trong trang tự luận.
 - `src/course.js` chứa dàn ý, ví dụ và số trang theo PDF 357 slide. Slide đầu lưu ý một số khái niệm có thể khác giáo trình mới. Khi cần đối chiếu, ưu tiên giáo trình theo yêu cầu của giảng viên.
 - Đề thi thử lấy câu 1–50 vì bám sát 15 chủ đề. Câu 51–60 vẫn có trong phần ôn mở rộng. Tỷ lệ câu ngắn theo chương 1, 2, 3 lần lượt là 1, 6, 3 để phủ cả ba chương. Cách chia này là lựa chọn luyện tập. Đề cương không ấn định tỷ lệ hay thang điểm chi tiết cho từng ý.
 

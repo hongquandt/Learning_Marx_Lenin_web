@@ -43,7 +43,8 @@ import { chapters, essays, questions, bank, byId } from './course'
 import Exam from './Exam'
 import { EssayFeedback } from './EssayFeedback'
 import { Outline, Writing, Recall, Reading, SourceAnswer } from './StudyTools'
-import Cards, { dueCount } from './Cards'
+import Cards from './Cards'
+import { dueCount, flashcards } from './flashcards'
 import Slides from './Slides'
 import './learn.css'
 
@@ -66,7 +67,7 @@ const initial = {
   history: [],
   schedule: {},
   recall: {},
-  round: null,
+  studyRound: null,
 }
 const key = 'on-triet-2026-v1'
 function read() {
@@ -389,6 +390,7 @@ function Home() {
 function Progress() {
   const { data } = useContext(Study)
   const pct = Math.round((data.done.length * 100) / bank.length)
+  const due = dueCount(data)
   return (
     <section className="panel side progress">
       <h3>
@@ -415,13 +417,13 @@ function Progress() {
           ))}
         </div>
       </div>
-      <a href={dueCount(data) ? '#cards/due' : '#cards'} className="row history studyNow">
+      <a href={due ? '#cards/due' : '#cards'} className="row history studyNow">
         <span>
           <Layers />
-          {dueCount(data) ? 'Ôn thẻ đến hạn' : 'Học bằng thẻ nhớ'}
+          {due ? 'Ôn thẻ đến hạn' : 'Học bằng thẻ nhớ'}
         </span>
         <span>
-          {dueCount(data) || 90} thẻ
+          {due || flashcards.length} thẻ
           <ChevronRight />
         </span>
       </a>
@@ -516,7 +518,7 @@ function Catalog({ page }) {
             : 'Danh mục ghi theo ảnh đề cương cuối kỳ, gồm 1 mục ở Chương 1, 10 mục ở Chương 2 và 4 mục ở Chương 3. Mỗi mục mở bài tương ứng trong Word.'}
       </p>
       {(short || (saved && pool.some((q) => q.n && q.answer))) && (
-        <a className="textlink" href={saved ? '#cards/saved' : '#cards'}>
+        <a className="textlink" href={saved ? '#cards/saved' : '#cards/word'}>
           <Layers />
           Học bằng thẻ nhớ
           <ArrowRight />
