@@ -78,7 +78,6 @@ export default function Cards({ data, update, target }) {
   const [undo, setUndo] = useState(null)
   const [now, setNow] = useState(Date.now)
   const flipButton = useRef(null)
-  const cardPanel = useRef(null)
   const { mode, topic, ids, pending, retried, results } = round
   const id = pending[0]
   const card = cardsById[id]
@@ -122,8 +121,8 @@ export default function Cards({ data, update, target }) {
     })
     requestAnimationFrame(() => {
       flipButton.current?.focus({ preventScroll: true })
-      if (cardPanel.current?.getBoundingClientRect().top < 0) {
-        cardPanel.current.scrollIntoView({ block: 'start' })
+      if (flipButton.current?.getBoundingClientRect().top < 0) {
+        flipButton.current.scrollIntoView({ block: 'start' })
       }
     })
   }
@@ -145,10 +144,7 @@ export default function Cards({ data, update, target }) {
         event.target.closest('input,textarea,select,[contenteditable]')
       )
         return
-      if (
-        event.code === 'Space' &&
-        (!event.target.closest('button,a') || event.target === flipButton.current)
-      ) {
+      if (event.code === 'Space' && !event.target.closest('button,a,summary')) {
         event.preventDefault()
         setRevealed((value) => !value)
       }
@@ -172,21 +168,22 @@ export default function Cards({ data, update, target }) {
 
   return (
     <section className="narrow memory">
-      <h2>Thẻ nhớ</h2>
-      <p className="muted">Tự trả lời, lật thẻ để đối chiếu, rồi chọn mức độ bạn nhớ được.</p>
-      <div className="flashOverview">
-        <button onClick={() => start('due', '')}>
-          <strong>{due}</strong>
-          <span>Đến hạn ôn</span>
-        </button>
-        <button onClick={() => start('new', '')}>
-          <strong>{fresh}</strong>
-          <span>Chưa học</span>
-        </button>
-        <button onClick={() => start('all', '')}>
-          <strong>{flashcards.length}</strong>
-          <span>Tất cả thẻ</span>
-        </button>
+      <div className="flashHeader">
+        <h2>Thẻ nhớ</h2>
+        <div className="flashOverview">
+          <button onClick={() => start('due', '')} aria-pressed={mode === 'due' && !topic}>
+            <strong>{due}</strong>
+            <span>Đến hạn</span>
+          </button>
+          <button onClick={() => start('new', '')} aria-pressed={mode === 'new' && !topic}>
+            <strong>{fresh}</strong>
+            <span>Chưa học</span>
+          </button>
+          <button onClick={() => start('all', '')} aria-pressed={mode === 'all' && !topic}>
+            <strong>{flashcards.length}</strong>
+            <span>Tất cả</span>
+          </button>
+        </div>
       </div>
       <div className="deckFilters">
         <select
@@ -228,7 +225,7 @@ export default function Cards({ data, update, target }) {
         <>
           <div className="row cardStatus">
             <span>
-              Đã xử lý {completed}/{ids.length} thẻ
+              Đã ôn {completed}/{ids.length} thẻ
             </span>
             <span>
               {retried.includes(id)
@@ -241,34 +238,36 @@ export default function Cards({ data, update, target }) {
             </span>
           </div>
           <progress aria-label="Tiến độ lượt ôn" max={ids.length} value={completed} />
-          <div className="panel flashCard" ref={cardPanel}>
-            <div className="row flashMeta">
-              <span>
-                Chương {card.chapter}
-                {lesson ? ' · ' + lesson.shortTitle : ''}
+          <button
+            ref={flipButton}
+            type="button"
+            className={'flashCard' + (revealed ? ' is-flipped' : '')}
+            onClick={() => setRevealed((value) => !value)}
+            aria-pressed={revealed}
+            aria-label={'Lật thẻ. ' + card.title}
+          >
+            <span className="flashFace flashFront" aria-hidden={revealed}>
+              <span className="flashMeta">
+                {card.n
+                  ? 'Câu ngắn ' + card.n
+                  : 'Chương ' + card.chapter + ' · ' + lesson.shortTitle}
               </span>
-              <span>{card.n ? 'Câu ngắn ' + card.n : 'Kiến thức trọng tâm'}</span>
-            </div>
-            <div className="flashBody">
-              <h3>{card.title}</h3>
-              {revealed && (
-                <div className="flashAnswer">
-                  <strong>Ý cần nhớ</strong>
-                  <p>{card.answer}</p>
-                </div>
-              )}
-            </div>
-            <button
-              ref={flipButton}
-              type="button"
-              className={'btn ' + (revealed ? '' : 'primary')}
-              onClick={() => setRevealed(!revealed)}
-              aria-expanded={revealed}
-            >
-              <Repeat2 />
-              {revealed ? 'Ẩn đáp án' : 'Lật thẻ'}
-            </button>
-          </div>
+              <span className="flashQuestion">{card.title}</span>
+              <span className="flashTurn">
+                <Repeat2 /> Chạm để lật
+              </span>
+            </span>
+            <span className="flashFace flashBack" aria-hidden={!revealed}>
+              <span className="flashMeta">Ý cần nhớ</span>
+              <span className="flashAnswer">{card.answer}</span>
+              <span className="flashTurn">
+                <Repeat2 /> Chạm để xem lại câu hỏi
+              </span>
+            </span>
+          </button>
+          <span className="flashAnnouncement" aria-live="polite">
+            {revealed ? card.answer : ''}
+          </span>
           {revealed ? (
             <>
               <div className="ratings">
@@ -287,8 +286,12 @@ export default function Cards({ data, update, target }) {
               <CardSource card={card} lesson={lesson} />
             </>
           ) : (
-            <p className="hint muted">
-              Phím cách để lật. Sau khi đối chiếu, dùng 1, 2 hoặc 3 để đánh giá.
+            <p className="flashKeys muted">
+              <kbd>Tab</kbd> để chọn, <kbd>Enter</kbd> hoặc <kbd>Space</kbd> để lật
+              <span> · </span>
+              <kbd>1</kbd>
+              <kbd>2</kbd>
+              <kbd>3</kbd> để đánh giá
             </p>
           )}
         </>
