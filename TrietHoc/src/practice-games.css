@@ -1,0 +1,488 @@
+/* Keyword reading and the two games share the site's study palette. */
+.head nav {
+  gap: clamp(9px, 1.6vw, 23px);
+}
+
+.keywordPage {
+  max-width: 1060px;
+}
+
+.keywordFilters {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0 16px;
+}
+
+.keywordFilters .search {
+  flex: 1;
+  width: auto;
+}
+
+.keywordLayout {
+  display: grid;
+  grid-template-columns: minmax(210px, 255px) minmax(0, 1fr);
+  align-items: start;
+  gap: 16px;
+}
+
+.keywordTopics {
+  display: grid;
+  padding: 8px;
+  max-height: 590px;
+  overflow-y: auto;
+}
+
+.keywordTopics button {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  padding: 9px 10px;
+  text-align: left;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.keywordTopics button span {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--green);
+}
+
+.keywordTopics button[aria-pressed='true'],
+.keywordTopics button:hover,
+.keywordTermHead button[aria-pressed='true'] {
+  color: var(--green);
+  background: var(--soft);
+}
+
+.keywordTopicSelect {
+  display: none;
+}
+
+.keywordLesson {
+  padding: clamp(16px, 3vw, 30px);
+}
+
+.keywordLesson > h3 {
+  font: 700 clamp(24px, 3.6vw, 31px)/1.28 var(--serif);
+  margin-top: 8px;
+}
+
+.rememberCue {
+  margin: 18px 0 23px;
+  border-left: 3px solid var(--green);
+  padding: 15px 17px;
+  border-radius: 0 11px 11px 0;
+  background: var(--soft);
+}
+
+.rememberCue > span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  color: var(--green);
+  font-weight: 700;
+}
+
+.rememberCue strong {
+  display: block;
+  margin-top: 6px;
+  font-size: 16px;
+}
+
+.rememberCue p,
+.keywordTerm p {
+  margin: 6px 0 0;
+}
+
+.keywordTermHead {
+  gap: 8px;
+  margin-bottom: 9px;
+}
+
+.keywordTermHead h3 {
+  font-size: 18px;
+}
+
+.keywordTermHead button {
+  min-height: 35px;
+  padding: 5px 9px;
+  font-size: 12px;
+}
+
+.keywordTerm {
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+}
+
+.keywordTerm h3,
+.keywordTerm summary {
+  color: var(--green);
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.keywordTerm summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.keywordTerm summary span {
+  flex: 0 0 auto;
+  font-weight: 500;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.keywordTerm .keywordSource {
+  margin-top: 7px;
+}
+
+.keywordSource {
+  font-size: 12px;
+  text-underline-offset: 3px;
+}
+
+.keywordSource svg {
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+}
+
+.keywordActions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  margin-top: 15px;
+}
+
+.topicKeywordLink {
+  margin: 0 0 14px;
+}
+
+.gamePage {
+  max-width: 860px;
+}
+
+.gameHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+}
+
+.gameTopic {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 18px;
+  max-width: 500px;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.gameTopic select {
+  max-width: 100%;
+  min-width: 0;
+  text-overflow: ellipsis;
+}
+
+.gameModes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.gameMode {
+  display: grid;
+  justify-items: start;
+  align-content: start;
+  grid-template-rows: auto auto 1fr auto;
+  gap: 10px;
+  padding: 22px;
+  text-align: left;
+  color: var(--muted);
+}
+
+.gameMode:hover {
+  border-color: var(--green);
+  background: var(--soft);
+}
+
+.gameIcon {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  color: var(--green);
+  background: var(--soft);
+  border-radius: 12px;
+}
+
+.gameIcon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.gameMode strong {
+  color: var(--text);
+  font: 700 25px/1.25 var(--serif);
+}
+
+.gameStart {
+  margin-top: 6px;
+  color: var(--green);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-weight: 700;
+}
+
+.quizBoard,
+.matchBoard,
+.gameResult {
+  padding: clamp(14px, 3.5vw, 27px);
+}
+
+.gameBoardHeader {
+  gap: 10px;
+}
+
+.gameBoardHeader span {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.quizMeaning {
+  padding: 15px;
+  background: var(--soft);
+  border-radius: 10px;
+  font-size: clamp(16px, 2.3vw, 21px);
+  line-height: 1.6;
+}
+
+.quizOptions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.quizOptions button,
+.matchColumns button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 50px;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--panel);
+  text-align: left;
+}
+
+.quizOptions button:hover:not(:disabled),
+.matchColumns button:hover:not(:disabled),
+.matchColumns button[aria-pressed='true'] {
+  border-color: var(--green);
+  background: var(--soft);
+}
+
+.quizOptions button:disabled,
+.matchColumns button:disabled {
+  opacity: 1;
+  cursor: default;
+}
+
+.quizOptions button:disabled:not(.gameCorrect):not(.gameIncorrect) {
+  color: var(--muted);
+}
+
+.quizOptions button > span {
+  display: grid;
+  place-items: center;
+  flex: 0 0 24px;
+  height: 24px;
+  font-weight: 700;
+  border: 1px solid currentColor;
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+.quizOptions svg,
+.matchColumns svg {
+  flex-shrink: 0;
+  margin-left: auto;
+  width: 17px;
+  height: 17px;
+}
+
+.quizOptions .gameCorrect,
+.matchColumns .gameCorrect {
+  color: var(--green);
+  border-color: var(--green);
+  background: var(--soft);
+}
+
+.quizOptions .gameIncorrect,
+.matchColumns .gameIncorrect {
+  color: var(--rust);
+  border-color: var(--rust);
+}
+
+.gameFeedback {
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+  margin-top: 15px;
+  padding-top: 13px;
+  border-top: 1px solid var(--line);
+}
+
+.gameFeedback p {
+  margin: 6px 0;
+}
+
+.gameFeedback a {
+  margin-top: 5px;
+}
+
+.gameResult {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.gameResult h3 {
+  flex: 1 0 calc(100% - 35px);
+}
+
+.gameResult svg {
+  color: var(--green);
+}
+
+.gameResult .primary svg {
+  color: inherit;
+}
+
+.matchStatus {
+  font-size: 13px;
+}
+
+.matchColumns {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 12px;
+}
+
+.matchColumns h4 {
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.matchColumns > div {
+  display: grid;
+  grid-auto-rows: 1fr;
+  grid-template-rows: auto;
+  gap: 8px;
+}
+
+.matchTerms button {
+  font-weight: 600;
+}
+
+.matchMeanings button {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.matchSources {
+  margin-top: 14px;
+}
+
+.matchSources > div {
+  padding-top: 6px;
+}
+
+.matchSources .keywordSource {
+  margin-left: 8px;
+}
+
+@media (max-width: 1160px) {
+  .head {
+    height: auto;
+    flex-wrap: wrap;
+    row-gap: 0;
+    padding-top: 7px;
+  }
+  .head nav {
+    order: 3;
+    width: 100%;
+    min-height: 47px;
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 700px) {
+  .keywordLayout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+  .keywordTopics {
+    display: none;
+  }
+  .keywordTopicSelect {
+    display: block;
+    width: 100%;
+    text-overflow: ellipsis;
+  }
+}
+
+@media (max-width: 520px) {
+  .head nav {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 0;
+    height: 54px;
+  }
+  .head nav a {
+    min-width: 0;
+    gap: 4px;
+    font-size: 10px;
+    line-height: 1.18;
+    white-space: normal;
+    text-align: center;
+  }
+  .head nav svg {
+    width: 16px;
+    height: 16px;
+  }
+  .quizOptions,
+  .gameModes {
+    grid-template-columns: 1fr;
+  }
+  .gameMode {
+    padding: 15px;
+  }
+  .matchColumns {
+    gap: 6px;
+  }
+  .matchColumns button {
+    padding: 7px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 355px) {
+  .head nav a {
+    font-size: 9px;
+  }
+}

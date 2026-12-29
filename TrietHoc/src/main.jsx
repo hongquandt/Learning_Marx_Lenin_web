@@ -33,6 +33,8 @@ import {
   ScrollText,
   Layers,
   Brain,
+  Gamepad2,
+  Lightbulb,
 } from 'lucide-react'
 import '@fontsource/be-vietnam-pro/400.css'
 import '@fontsource/be-vietnam-pro/500.css'
@@ -46,14 +48,19 @@ import { Outline, Writing, Recall, Reading, SourceAnswer } from './StudyTools'
 import Cards from './Cards'
 import { dueCount, flashcards } from './flashcards'
 import Slides from './Slides'
+import KeywordStudy from './KeywordStudy'
+import Games from './Games'
 import './learn.css'
+import './practice-games.css'
 
 const Study = createContext(null)
 const nav = [
   ['home', 'Tổng quan', LayoutGrid],
-  ['short', 'Câu hỏi ngắn', ListChecks],
+  ['short', 'Câu ngắn', ListChecks],
   ['essay', 'Tự luận', SquarePen],
+  ['keywords', 'Từ khóa', Lightbulb],
   ['cards', 'Thẻ nhớ', Layers],
+  ['games', 'Trò chơi', Gamepad2],
   ['exam', 'Thi thử', ClipboardList],
 ]
 const initial = {
@@ -158,7 +165,12 @@ function App() {
           {!locked && (
             <nav>
               {nav.map(([id, label, Icon]) => (
-                <a key={id} href={'#' + id} className={active === id ? 'active' : ''}>
+                <a
+                  key={id}
+                  href={'#' + id}
+                  className={active === id ? 'active' : ''}
+                  aria-current={active === id ? 'page' : undefined}
+                >
                   <Icon />
                   {label}
                 </a>
@@ -192,6 +204,10 @@ function App() {
           <Exam data={data} update={update} historyOnly={page === 'history' && !locked} />
         ) : active === 'cards' ? (
           <Cards key={page} data={data} update={update} target={page.split('/')[1]} />
+        ) : active === 'keywords' ? (
+          <KeywordStudy key={page} target={page.split('/')[1]} />
+        ) : active === 'games' ? (
+          <Games key={page} target={page.split('/')[1]} />
         ) : page === 'slides' ? (
           <Slides />
         ) : item ? (
@@ -635,6 +651,9 @@ function Practice({ item }) {
         <h2>{item.title}</h2>
         {prompt ? (
           <>
+            <a className="textlink topicKeywordLink" href={'#keywords/' + n}>
+              <Lightbulb /> Từ khóa & mẹo nhớ <ArrowRight />
+            </a>
             <div className="tabs">
               {[
                 [List, 'Dàn ý'],

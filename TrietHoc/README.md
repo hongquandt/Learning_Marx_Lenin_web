@@ -8,6 +8,8 @@
 
 - Chọn một chương để xem chủ đề. Mỗi chủ đề có đề luyện, dàn ý, ví dụ, liên kết slide, bài tham khảo và ô luyện viết.
 - Vào **Tự kiểm tra** để trình bày từng ý trước khi mở lời giải. Dấu tích được lưu riêng cho từng chủ đề. Nút **Đọc toàn bài** trong phần tham khảo mở tất cả các mục.
+- **Từ khóa** có 64 thuật ngữ và một mẹo nhớ cho mỗi mục trong 15 chủ đề. Dùng nút **Ẩn nghĩa để tự nhớ**, rồi mở từng nghĩa và xem nguồn Word hoặc slide.
+- **Trò chơi** dùng cùng bộ từ khóa. **Chọn từ khóa** giải thích đáp án và cho luyện lại câu sai. **Ghép cặp** cho chọn từ hoặc nghĩa trước, cộng số cặp đúng và ghi nhận số lần ghép sai trong lượt.
 - **Thẻ nhớ** gồm 75 thẻ kiến thức cho 15 chủ đề tự luận và đủ 60 câu ngắn từ Word. Chạm bất kỳ chỗ nào trên thẻ để lật. Dùng Tab để chọn thẻ rồi nhấn Enter hoặc Space để lật. Sau đó chọn **Quên**, **Nhớ một phần** hoặc **Nhớ đủ** bằng phím 1, 2 hoặc 3. Lượt đề xuất ưu tiên thẻ đến hạn, tối đa 16 thẻ mỗi lượt và tối đa 8 thẻ mới. Thẻ quên được xếp lại tối đa một lần trong lượt. Thẻ nhớ một phần được hẹn trong vòng một ngày. Thẻ đến hạn và nhớ đủ được giãn lịch theo mốc 1, 3, 7, 14 và 30 ngày. Ôn sớm và nhớ đủ giữ nguyên hạn.
 - **Tra cứu trong 357 slide** chia PDF thành 46 mục, hỗ trợ tìm không dấu theo tiêu đề và lớp chữ của từng trang. Các trang ảnh có thể cần xem trực tiếp. Trình xem PDF của trình duyệt quyết định việc nhảy đến số trang đã chọn.
 - Trong mục **Câu hỏi ngắn**, viết thử rồi mở đáp án. Có thể lọc theo chương, trạng thái, câu trọng tâm hoặc mở rộng.
