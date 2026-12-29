@@ -446,7 +446,7 @@
   }
 }
 
-@media (max-width: 520px) {
+@media (max-width: 720px) {
   .head nav {
     display: grid;
     grid-template-columns: repeat(7, minmax(0, 1fr));
@@ -454,9 +454,11 @@
     height: 54px;
   }
   .head nav a {
+    flex-direction: column;
+    justify-content: center;
     min-width: 0;
     gap: 4px;
-    font-size: 10px;
+    font-size: 11px;
     line-height: 1.18;
     white-space: normal;
     text-align: center;
@@ -464,6 +466,24 @@
   .head nav svg {
     width: 16px;
     height: 16px;
+  }
+  .keywordFilters .search,
+  .keywordPage select,
+  .keywordTermHead button,
+  .gameTopic select,
+  .deckFilters select,
+  .deckFilters .btn {
+    min-height: 44px;
+  }
+  .keywordFilters input[type='search'],
+  .writing textarea {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 520px) {
+  .head nav a {
+    font-size: 10px;
   }
   .quizOptions,
   .gameModes {
