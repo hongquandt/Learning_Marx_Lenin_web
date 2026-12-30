@@ -1,4 +1,5 @@
 import { essays } from './course'
+import { keywordExercises } from './keyword-exercises'
 
 // Word section numbers refer to the supplied outline, in the same order as the essay tabs.
 const groups = [
@@ -402,12 +403,14 @@ export const keywordLessons = essays.map((essay, index) => {
     cue,
     tip,
     slide,
+    exercise: keywordExercises[index],
     terms: terms.map(([section, title, meaning, slide], position) => ({
       id: essay.n + '-' + (position + 1),
       title,
       meaning,
       essay,
       slide,
+      sectionNumber: section,
       section: essay.source.sections[section - 1].heading.replace(/^(?:\*\s*|[a-z]\)\s*)|:$/g, ''),
     })),
   }

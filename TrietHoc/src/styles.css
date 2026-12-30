@@ -153,8 +153,7 @@ nav {
   height: 100%;
   gap: 36px;
 }
-nav a,
-.saved {
+nav a {
   font-weight: 500;
   font-size: 14px;
   gap: 8px;
@@ -187,17 +186,7 @@ nav a.active:after {
   inset: auto 0 -1px;
 }
 .utilities {
-  gap: 20px;
-}
-.saved {
-  border-right: 1px solid var(--line);
-  padding-right: 22px;
-}
-.saved small {
-  font-size: 11px;
-  background: var(--soft);
-  padding: 2px 6px;
-  border-radius: 20px;
+  gap: 8px;
 }
 .icon {
   display: inline-grid;
@@ -208,6 +197,13 @@ nav a.active:after {
   border-radius: 50%;
 }
 .icon:hover {
+  background: var(--soft);
+}
+.utilities .icon {
+  width: 44px;
+  height: 44px;
+}
+.utilities .saved.selected {
   background: var(--soft);
 }
 .utilities .icon svg {
@@ -886,16 +882,12 @@ dialog::backdrop {
   nav {
     gap: 20px;
   }
-  nav a,
-  .saved {
+  nav a {
     font-size: 13px;
     gap: 5px;
   }
   .utilities {
-    gap: 10px;
-  }
-  .saved {
-    padding-right: 10px;
+    gap: 4px;
   }
   .brand {
     font-size: 25px;
@@ -936,20 +928,29 @@ dialog::backdrop {
     height: 80px;
   }
 }
-@media (max-width: 820px) {
+@media (max-width: 620px) {
   .head {
     height: auto;
     flex-wrap: wrap;
     gap: 0;
-    padding-top: 10px;
+    padding-top: 5px;
   }
   nav {
     order: 3;
     width: 100%;
-    justify-content: space-between;
-    height: 50px;
-    gap: 5px;
+    height: 46px;
+    gap: 0;
   }
+  nav a {
+    flex: 1;
+    justify-content: center;
+  }
+  nav a svg {
+    width: 16px;
+    height: 16px;
+  }
+}
+@media (max-width: 820px) {
   .heroArt {
     width: 58%;
     background-position: 52% bottom;
@@ -1131,17 +1132,6 @@ dialog::backdrop {
   }
 }
 @media (max-width: 520px) {
-  nav {
-    height: 62px;
-    margin-top: 5px;
-  }
-  nav a {
-    flex-direction: column;
-    justify-content: center;
-    gap: 3px;
-    font-size: 11px;
-    flex: 1;
-  }
   .heading h2 {
     font-size: 22px;
   }

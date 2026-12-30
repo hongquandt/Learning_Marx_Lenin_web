@@ -91,9 +91,10 @@ export function Recall({ item, checked, setChecked }) {
   )
 }
 
-export function Reading({ item }) {
+export function Reading({ item, sectionNumber = 1 }) {
   const { title, sections } = item.source
-  const [open, setOpen] = useState([0])
+  const initial = sectionNumber >= 1 && sectionNumber <= sections.length ? sectionNumber - 1 : 0
+  const [open, setOpen] = useState([initial])
   const all = open.length === sections.length
   const sourceReminder = essaySourceReminders[item.id]
   return (

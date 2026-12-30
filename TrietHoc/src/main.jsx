@@ -56,13 +56,32 @@ import './practice-games.css'
 const Study = createContext(null)
 const nav = [
   ['home', 'Tổng quan', LayoutGrid],
-  ['short', 'Câu ngắn', ListChecks],
-  ['essay', 'Tự luận', SquarePen],
-  ['keywords', 'Từ khóa', Lightbulb],
-  ['cards', 'Thẻ nhớ', Layers],
-  ['games', 'Trò chơi', Gamepad2],
+  ['study', 'Ôn tập', BookOpen],
   ['exam', 'Thi thử', ClipboardList],
 ]
+const studyGroups = [
+  {
+    title: 'Học theo đề cương',
+    links: [
+      ['essay', 'Tự luận', SquarePen, 'Đề cương Word, dàn ý và luyện viết'],
+      ['short', 'Câu hỏi ngắn', ListChecks, '60 câu kèm đáp án'],
+      ['keywords', 'Từ khóa & mẹo nhớ', Lightbulb, 'Nắm ý, tự nhớ và vận dụng'],
+    ],
+  },
+  {
+    title: 'Luyện nhớ',
+    links: [
+      ['cards', 'Thẻ nhớ', Layers, 'Lật thẻ và ôn theo lịch'],
+      ['games', 'Trò chơi', Gamepad2, 'Chọn từ khóa và ghép cặp'],
+    ],
+  },
+]
+const studyRoutes = new Set([
+  'study',
+  'slides',
+  ...studyGroups.flatMap(({ links }) => links.map(([id]) => id)),
+])
+
 const initial = {
   done: [],
   saved: [],
@@ -75,6 +94,7 @@ const initial = {
   schedule: {},
   recall: {},
   studyRound: null,
+  keywordReviews: {},
 }
 const key = 'on-triet-2026-v1'
 function read() {
@@ -139,14 +159,12 @@ function App() {
     window.addEventListener('hashchange', change)
     return () => window.removeEventListener('hashchange', change)
   }, [])
-  const item = Object.hasOwn(byId, page) ? byId[page] : null
-  const active = item
-    ? item.prompt
-      ? 'essay'
-      : 'short'
-    : page === 'history'
-      ? 'exam'
-      : page.split('/')[0]
+  const [route, segment] = page.split('/')
+  const isSectionLink = /^e\d+\/\d+$/.test(page)
+  const itemKey = isSectionLink ? route : page
+  const item = Object.hasOwn(byId, itemKey) ? byId[itemKey] : null
+  const active = item ? (item.prompt ? 'essay' : 'short') : page === 'history' ? 'exam' : route
+  const activeNav = studyRoutes.has(active) ? 'study' : active
   const locked = !!data.exam
   const filter = filters[page] || { q: '', chapter: '', scope: '' }
   const changeFilter = (values) => setFilters({ ...filters, [page]: { ...filter, ...values } })
@@ -163,13 +181,13 @@ function App() {
             Ôn Triết
           </a>
           {!locked && (
-            <nav>
+            <nav aria-label="Điều hướng chính">
               {nav.map(([id, label, Icon]) => (
                 <a
                   key={id}
                   href={'#' + id}
-                  className={active === id ? 'active' : ''}
-                  aria-current={active === id ? 'page' : undefined}
+                  className={activeNav === id ? 'active' : ''}
+                  aria-current={activeNav === id ? (page === id ? 'page' : 'location') : undefined}
                 >
                   <Icon />
                   {label}
@@ -179,9 +197,14 @@ function App() {
           )}
           <div className="utilities">
             {!locked && (
-              <a className={'saved ' + (active === 'saved' ? 'selected' : '')} href="#saved">
+              <a
+                className={'icon saved ' + (active === 'saved' ? 'selected' : '')}
+                href="#saved"
+                title="Câu hỏi đã lưu"
+                aria-label="Câu hỏi đã lưu"
+                aria-current={active === 'saved' ? 'page' : undefined}
+              >
                 <Bookmark />
-                Đã lưu{data.saved.length > 0 && <small>{data.saved.length}</small>}
               </a>
             )}
             <button
@@ -202,16 +225,33 @@ function App() {
         )}
         {locked || active === 'exam' ? (
           <Exam data={data} update={update} historyOnly={page === 'history' && !locked} />
+        ) : active === 'study' ? (
+          <StudyHub />
         ) : active === 'cards' ? (
-          <Cards key={page} data={data} update={update} target={page.split('/')[1]} />
+          <Cards key={page} data={data} update={update} target={segment} />
         ) : active === 'keywords' ? (
-          <KeywordStudy key={page} target={page.split('/')[1]} />
+          <KeywordStudy
+            key={page}
+            target={segment}
+            startInRecall={page.endsWith('/recall')}
+            reviews={data.keywordReviews}
+            onReview={(id, entry) =>
+              setData((current) => ({
+                ...current,
+                keywordReviews: { ...current.keywordReviews, [id]: entry },
+              }))
+            }
+          />
         ) : active === 'games' ? (
-          <Games key={page} target={page.split('/')[1]} />
+          <Games key={page} target={segment} />
         ) : page === 'slides' ? (
           <Slides />
         ) : item ? (
-          <Practice key={page} item={item} />
+          <Practice
+            key={page}
+            item={item}
+            wordSection={isSectionLink ? Number(segment) : undefined}
+          />
         ) : ['short', 'essay', 'saved'].includes(page) ? (
           <Catalog key={page} page={page} />
         ) : (
@@ -219,6 +259,42 @@ function App() {
         )}
       </main>
     </Study.Provider>
+  )
+}
+
+function StudyHub() {
+  const { data } = useContext(Study)
+  const last = byId[data.last]
+  return (
+    <section className="narrow studyHub">
+      <div className="studyHubHeading">
+        <h2>Ôn tập</h2>
+        {last && (
+          <a className="textlink" href={'#' + last.id}>
+            Tiếp tục bài gần nhất <ArrowRight />
+          </a>
+        )}
+      </div>
+      <div className="studyGroups">
+        {studyGroups.map(({ title, links }) => (
+          <section className="panel studyGroup" key={title}>
+            <h3>{title}</h3>
+            {links.map(([id, label, Icon, description]) => (
+              <a className="studyEntry" key={id} href={'#' + id}>
+                <span className="studyEntryIcon">
+                  <Icon aria-hidden="true" />
+                </span>
+                <span>
+                  <strong>{label}</strong>
+                  <small>{description}</small>
+                </span>
+                <ChevronRight className="studyEntryArrow" aria-hidden="true" />
+              </a>
+            ))}
+          </section>
+        ))}
+      </div>
+    </section>
   )
 }
 
@@ -246,10 +322,7 @@ function Home() {
   const { data, filter, open, setOpen } = useContext(Study)
   const [collapsed, setCollapsed] = useState([])
   useEffect(() => setCollapsed([]), [filter.q])
-  const next =
-    byId[data.last] && !data.done.includes(data.last)
-      ? data.last
-      : bank.find((i) => !data.done.includes(i.id))?.id || 'e1'
+  const next = byId[data.last] && !data.done.includes(data.last) ? data.last : 'study'
   const filtered = essays.filter(
     (t) => matches(t, filter.q) || questions.some((q) => q.topic === t.n && matches(q, filter.q)),
   )
@@ -281,7 +354,7 @@ function Home() {
           </div>
           <div className="actions">
             <a className="btn primary" href={'#' + next}>
-              {data.last ? 'Tiếp tục ôn tập' : 'Bắt đầu ôn tập'}
+              {next === 'study' ? 'Bắt đầu ôn tập' : 'Tiếp tục ôn tập'}
               <ArrowRight />
             </a>
             <a className="btn" href="#exam">
@@ -608,7 +681,7 @@ function Catalog({ page }) {
   )
 }
 
-function Practice({ item }) {
+function Practice({ item, wordSection }) {
   const { data, update, toggle } = useContext(Study)
   const [tab, setTab] = useState(2)
   const [reveal, setReveal] = useState(false)
@@ -683,7 +756,7 @@ function Practice({ item }) {
               />
             </div>
             <div hidden={tab !== 2}>
-              <Reading item={item} />
+              <Reading item={item} sectionNumber={wordSection} />
             </div>
             {tab === 3 && (
               <>
