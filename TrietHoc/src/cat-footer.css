@@ -1,0 +1,78 @@
+.catFooter {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+  margin-top: 24px;
+  padding: 12px clamp(18px, 4vw, 42px);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: linear-gradient(113deg, var(--soft), var(--panel) 76%);
+  color: var(--text);
+}
+
+.catIntro h2 {
+  margin: 0 0 8px;
+  color: var(--green);
+  font-size: clamp(1.2rem, 2.2vw, 1.55rem);
+}
+
+.catIntro p {
+  max-width: 32ch;
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.catCorner {
+  position: relative;
+  justify-self: center;
+  width: min(100%, 360px);
+}
+
+.catStage {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 16px;
+  background: transparent;
+  cursor: pointer;
+  touch-action: pan-y;
+}
+
+.catStage:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+
+.catStage canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 1;
+}
+
+.catReaction {
+  position: absolute;
+  top: 16%;
+  right: 6%;
+  color: var(--green);
+  font-size: 0.82rem;
+  font-weight: 600;
+  pointer-events: none;
+}
+
+@media (max-width: 600px) {
+  .catFooter {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    padding-top: 20px;
+    text-align: center;
+  }
+
+  .catIntro p {
+    margin-inline: auto;
+  }
+}

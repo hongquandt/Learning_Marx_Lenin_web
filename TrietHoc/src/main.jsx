@@ -50,6 +50,7 @@ import { dueCount, flashcards } from './flashcards'
 import Slides from './Slides'
 import KeywordStudy from './KeywordStudy'
 import Games from './Games'
+import CatFooter from './CatFooter'
 import './learn.css'
 import './practice-games.css'
 
@@ -472,6 +473,7 @@ function Home() {
           </section>
         </aside>
       </div>
+      <CatFooter />
     </>
   )
 }
